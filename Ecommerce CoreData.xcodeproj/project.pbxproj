@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		C4AB70D32F398C66001562D8 /* Ecommerce CoreDara.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Ecommerce CoreDara.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4AB70D32F398C66001562D8 /* Ecommerce CoreData.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Ecommerce CoreData.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -40,7 +40,7 @@
 		C4AB70D42F398C66001562D8 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C4AB70D32F398C66001562D8 /* Ecommerce CoreDara.app */,
+				C4AB70D32F398C66001562D8 /* Ecommerce CoreData.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		C4AB70D22F398C66001562D8 /* Ecommerce CoreDara */ = {
+		C4AB70D22F398C66001562D8 /* Ecommerce CoreData */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C4AB70E32F398C67001562D8 /* Build configuration list for PBXNativeTarget "Ecommerce CoreDara" */;
+			buildConfigurationList = C4AB70E32F398C67001562D8 /* Build configuration list for PBXNativeTarget "Ecommerce CoreData" */;
 			buildPhases = (
 				C4AB70CF2F398C66001562D8 /* Sources */,
 				C4AB70D02F398C66001562D8 /* Frameworks */,
@@ -63,11 +63,11 @@
 			fileSystemSynchronizedGroups = (
 				C4AB70D52F398C66001562D8 /* Ecommerce CoreDara */,
 			);
-			name = "Ecommerce CoreDara";
+			name = "Ecommerce CoreData";
 			packageProductDependencies = (
 			);
 			productName = "Ecommerce CoreDara";
-			productReference = C4AB70D32F398C66001562D8 /* Ecommerce CoreDara.app */;
+			productReference = C4AB70D32F398C66001562D8 /* Ecommerce CoreData.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = C4AB70CE2F398C66001562D8 /* Build configuration list for PBXProject "Ecommerce CoreDara" */;
+			buildConfigurationList = C4AB70CE2F398C66001562D8 /* Build configuration list for PBXProject "Ecommerce CoreData" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				C4AB70D22F398C66001562D8 /* Ecommerce CoreDara */,
+				C4AB70D22F398C66001562D8 /* Ecommerce CoreData */,
 			);
 		};
 /* End PBXProject section */
@@ -313,7 +313,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		C4AB70CE2F398C66001562D8 /* Build configuration list for PBXProject "Ecommerce CoreDara" */ = {
+		C4AB70CE2F398C66001562D8 /* Build configuration list for PBXProject "Ecommerce CoreData" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C4AB70E12F398C67001562D8 /* Debug */,
@@ -322,7 +322,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C4AB70E32F398C67001562D8 /* Build configuration list for PBXNativeTarget "Ecommerce CoreDara" */ = {
+		C4AB70E32F398C67001562D8 /* Build configuration list for PBXNativeTarget "Ecommerce CoreData" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C4AB70E42F398C67001562D8 /* Debug */,
